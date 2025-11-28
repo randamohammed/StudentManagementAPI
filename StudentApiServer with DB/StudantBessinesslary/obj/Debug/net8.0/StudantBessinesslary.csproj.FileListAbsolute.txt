@@ -1,0 +1,30 @@
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.csproj.AssemblyReference.cache
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.AssemblyInfoInputs.cache
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.AssemblyInfo.cs
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.csproj.CoreCompileInputs.cache
+C:\Users\Weal\source\repos\StudantBessinesslary\bin\Debug\net8.0\StudantBessinesslary.deps.json
+C:\Users\Weal\source\repos\StudantBessinesslary\bin\Debug\net8.0\StudantBessinesslary.dll
+C:\Users\Weal\source\repos\StudantBessinesslary\bin\Debug\net8.0\StudantBessinesslary.pdb
+C:\Users\Weal\source\repos\StudantBessinesslary\bin\Debug\net8.0\StudantAcessesLary.dll
+C:\Users\Weal\source\repos\StudantBessinesslary\bin\Debug\net8.0\StudantAcessesLary.pdb
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\StudantB.CFA16A58.Up2Date
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.dll
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\refint\StudantBessinesslary.dll
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.pdb
+C:\Users\Weal\source\repos\StudantBessinesslary\obj\Debug\net8.0\ref\StudantBessinesslary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\bin\Debug\net8.0\StudantBessinesslary.deps.json
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\bin\Debug\net8.0\StudantBessinesslary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\bin\Debug\net8.0\StudantBessinesslary.pdb
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\bin\Debug\net8.0\StudantAcessesLary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\bin\Debug\net8.0\StudantAcessesLary.pdb
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.csproj.AssemblyReference.cache
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.AssemblyInfoInputs.cache
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.AssemblyInfo.cs
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.csproj.CoreCompileInputs.cache
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\StudantB.CFA16A58.Up2Date
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\refint\StudantBessinesslary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\StudantBessinesslary.pdb
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantBessinesslary\obj\Debug\net8.0\ref\StudantBessinesslary.dll

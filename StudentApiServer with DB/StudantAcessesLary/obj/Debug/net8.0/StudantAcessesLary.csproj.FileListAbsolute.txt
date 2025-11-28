@@ -1,0 +1,24 @@
+C:\Users\Weal\source\repos\StudantAcessesLary\bin\Debug\net8.0\StudantAcessesLary.deps.json
+C:\Users\Weal\source\repos\StudantAcessesLary\bin\Debug\net8.0\StudantAcessesLary.dll
+C:\Users\Weal\source\repos\StudantAcessesLary\bin\Debug\net8.0\StudantAcessesLary.pdb
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.csproj.AssemblyReference.cache
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.AssemblyInfoInputs.cache
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.AssemblyInfo.cs
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.csproj.CoreCompileInputs.cache
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.dll
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\refint\StudantAcessesLary.dll
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.pdb
+C:\Users\Weal\source\repos\StudantAcessesLary\obj\Debug\net8.0\ref\StudantAcessesLary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\bin\Debug\net8.0\StudantAcessesLary.deps.json
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\bin\Debug\net8.0\StudantAcessesLary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\bin\Debug\net8.0\StudantAcessesLary.pdb
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.csproj.AssemblyReference.cache
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.AssemblyInfoInputs.cache
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.AssemblyInfo.cs
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.csproj.CoreCompileInputs.cache
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\refint\StudantAcessesLary.dll
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\StudantAcessesLary.pdb
+D:\Pictures\Randa\My Personal Projact\Full API Projact\StudentApiServer with DB\StudantAcessesLary\obj\Debug\net8.0\ref\StudantAcessesLary.dll
